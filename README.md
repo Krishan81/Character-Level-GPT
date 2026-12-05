@@ -10,7 +10,7 @@ This project is intended for learning the fundamentals of GPT-style language mod
 
 ## Project Architecture
 
-![Character-Level GPT Architecture](Character-Level GPT Project Infographic)
+![Character-Level GPT Architecture](Character-Level GPT Project Infographic.png)
 
 ### Workflow
 
